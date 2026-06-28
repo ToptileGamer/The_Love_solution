@@ -1,0 +1,24 @@
+.card {
+  padding: 10px 18px;
+  border-radius: var(--radius-full);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  font-family: inherit;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.card:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  background: rgba(231, 111, 145, 0.04);
+}
+
+.text {
+  font-weight: var(--font-weight-medium);
+}
